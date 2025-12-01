@@ -1,0 +1,1 @@
+This project uses the Live Server extension in VS Code to run properly.
